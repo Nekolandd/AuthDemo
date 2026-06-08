@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AuthDemo</string>
+    <!-- REEMPLAZAR AQUÍ CON TU WEB CLIENT ID DE GOOGLE DEVELOPER CONSOLE -->
+    <string name="web_client_id">328795711588-q1s7in6b6f6v1d9ccrahno4c1vjrt5qg.apps.googleusercontent.com</string>
+</resources>
